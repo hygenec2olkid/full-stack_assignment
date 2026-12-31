@@ -1,4 +1,4 @@
-# Primo Assignment
+# Full-Stack Assignment
 
 Repo นี้มี 2 project แยกกัน แต่ละ folder ติดตั้งและรันได้เอง
 
@@ -13,8 +13,8 @@ Repo นี้มี 2 project แยกกัน แต่ละ folder ติ�
 - Git
 
 ```sh
-git clone https://github.com/hygenec2olkid/primo_assignment.git
-cd primo_assignment
+git clone https://github.com/hygenec2olkid/full-stack_assignment.git
+cd full-stack_assignment
 ```
 
 ## รัน unit test
